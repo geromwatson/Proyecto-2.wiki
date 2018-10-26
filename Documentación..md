@@ -29,6 +29,7 @@ Planificación y administración del proyecto.
 •	Plan de iteraciones.
 
 1.	Span 1, Minimal System Span:
+
 	El juego avanza hacia la derecha.
 	Mover el caballero hacia cualquier dirección.
 	Servidor genera y ordena las oleadas.
@@ -71,6 +72,7 @@ Planificación y administración del proyecto.
 •	Asignación de tareas a cada miembro del equipo.
 
 1.	Daniel Brenes Martínez:
+
 	Los enemigos lanzan un objeto fuego para intentar derribar al jugador.
 	Desplegar la información del dragón cuando se le da click a este
 	Desplegar en pantalla la alineación que se está utilizando.
